@@ -1,0 +1,85 @@
+/* --- PAYMENT CONFIRMATION PAGE --- */
+.payment {
+    padding: 2rem 0;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .payment__h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  .payment__h2 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 2rem;
+  }
+  .payment__h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .payment__order {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center; 
+    margin-bottom: 2rem;
+  }
+  
+  .payment__order__details,
+  .payment__order__shipping {
+    background-color: #f3f4e7;
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    flex: 1 1 250px;  
+    max-width: 350px;
+    text-align: left;
+  }
+  
+  .payment__order__details h4,
+  .payment__order__details h5,
+  .payment__order__details span {
+    display: block;
+    margin-bottom: 0.5rem;
+    background-color: #fff;
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 0.4rem;
+    color: #565f45;
+  }
+  
+  .payment__order__shipping h4 {
+    margin-bottom: 0.5rem;
+    color: #565f45;
+    font-weight: 600;
+  }
+  .payment__order__shipping p {
+    background-color: #fff;
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 0.6rem;
+    color: #565f45;
+    line-height: 1.4;
+  }
+  
+  .payment__back a {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #8e9e4c; 
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    border: 1px solid #7e8e44;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .payment__back a:hover {
+    background-color: #7e8e44;
+    transform: scale(1.02);
+  }
+  

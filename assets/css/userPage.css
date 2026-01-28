@@ -1,0 +1,259 @@
+/* User pages */
+/* User Dashboard */
+
+.user {
+    text-align: center;
+
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user__buttons a {
+    display: inline-block;
+    width: 300px;
+    height: 80px;
+
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    vertical-align: middle;
+    text-align: center;
+
+    background-color: #FF2A58;
+
+    border-radius: 10px;
+    border: 1px solid #fff;
+}
+
+.user__buttons a:nth-child(2) {
+    margin-left: 50px;
+}
+
+.user__buttons a span {
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 80px;
+}
+
+
+
+.user__h3 {
+    margin-bottom: 30px;
+}
+
+.user__vinyl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 90%;
+
+    margin-top: 50px;
+}
+
+.user__vinyl__album {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.user__vinyl__buttons__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user__vinyl__albums--buttons {
+    display: inline-block;
+    margin-top: 10px;
+
+    text-decoration: none;
+    color: #FFF;
+    font-size: 18px;
+}
+
+.user__vinyl__albums--buttons:hover {
+    cursor: pointer;
+}
+
+/* Account page */
+
+.account {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto; 
+  }
+  
+  .account__h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .status-message {
+    background-color: #ffe8e8; 
+    color: #c00;
+    padding: 0.7rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .account__details {
+    background-color: #f3f4e7; 
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  
+  .account__h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .account__details__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  
+  .account__details__item {
+    flex: 1 1 300px;
+    min-width: 250px;
+    background-color: #fff;  
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  
+  .account__details__item label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: #565f45;
+    font-weight: 500;
+  }
+  
+  .account__details__item span {
+    display: block;
+    font-size: 1rem;
+    padding: 0.4rem;
+    background-color: #fafafa;
+    border-radius: 4px;
+    border: 1px solid #eee;
+    color: #333;
+  }
+  
+  .account__details__item form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  
+  .account__details__item form input[type="text"] {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  .account__details__item--button {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #8e9e4c;  
+    color: #fff;
+    border: 1px solid #7e8e44;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s;
+  }
+  .account__details__item--button:hover {
+    background-color: #7e8e44;
+  }
+  
+
+/* Upload page */
+
+.upload {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+  }
+  .upload__h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .status-message {
+    background-color: #ffe8e8;
+    color: #c00;
+    padding: 0.7rem;
+    border-radius: 4px;
+    margin: 1rem auto;
+    text-align: center;
+    max-width: 600px;
+  }
+  
+  .upload__form__container {
+    background-color: #f3f4e7; 
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  
+  .upload__form__container form {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr; 
+  }
+  .upload__form__container form > div {
+    display: flex;
+    flex-direction: column;
+  }
+  .upload__form__container form label {
+    margin-bottom: 0.3rem;
+    color: #565f45;
+    font-weight: 500;
+  }
+  .upload__form__container form input[type="text"],
+  .upload__form__container form input[type="number"],
+  .upload__form__container form input[type="date"],
+  .upload__form__container form textarea,
+  .upload__form__container form select {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+  }
+  
+  #upload__form__container--submit {
+    grid-column: 1 / 3; 
+    justify-self: center;
+    padding: 0.7rem 1.5rem;
+    background-color: #8e9e4c;
+    color: #fff;
+    border: 1px solid #7e8e44;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 1rem;
+  }
+  #upload__form__container--submit:hover {
+    background-color: #7e8e44;
+  }
+  
+  @media (max-width: 768px) {
+    .upload__form__container form {
+      grid-template-columns: 1fr;
+    }
+  }
+  

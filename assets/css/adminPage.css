@@ -1,0 +1,143 @@
+/* ----- ADMIN / USERS / PENDING ----- */
+
+
+  
+  .admin h2.user__h2,
+  .users h2.users__h2,
+  .pending h2.pending__h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .user__buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  .user__buttons a {
+    background-color: #8e9e4c;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 1px solid #7e8e44;
+    transition: background-color 0.3s;
+  }
+  .user__buttons a:hover {
+    background-color: #7e8e44;
+  }
+  
+  .admin__statistics {
+    margin-top: 2rem;
+  }
+  .admin__statistics--h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  .admin__statistics--container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+  .admin__statistics--item {
+    background-color: #f3f4e7;
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1rem;
+    min-width: 180px;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  .admin__statistics--item-h4 {
+    margin-bottom: 0.5rem;
+    color: #565f45;
+  }
+  .admin__statistics--item-p {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  
+  .users__container {
+    margin-top: 1.5rem;
+  }
+  .users__table {
+    width: 100%;
+    overflow-x: auto; 
+  }
+  .users__table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .users__table table th,
+  .users__table table td {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    text-align: left;
+  }
+  .users__table--delete-button {
+    background-color: #d66;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 0.4rem;
+    transition: background-color 0.3s;
+  }
+  .users__table--delete-button:hover {
+    background-color: #c55;
+  }
+  
+  /* Pending Albums */
+  .pending__albums {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    margin-top: 1.5rem;
+  }
+  .pending__album {
+    background-color: #f3f4e7;
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  .pending__album:hover {
+    transform: translateY(-2px);
+  }
+  .pending__album img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+  }
+  .pending__album h2,
+  .pending__album h3,
+  .pending__album span {
+    display: block;
+    margin-bottom: 0.5rem;
+    background-color: #fff;
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 0.3rem;
+    color: #565f45;
+  }
+  .pending__album a {
+    display: inline-block;
+    margin: 0.3rem;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    background-color: #8e9e4c;
+    color: #fff;
+    border-radius: 4px;
+  }
+  .pending__album a:hover {
+    background-color: #7e8e44;
+  }
+  

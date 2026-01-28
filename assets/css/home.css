@@ -1,0 +1,115 @@
+
+
+
+/* ----- HOME PAGE MAIN CONTAINER ----- */
+
+.home {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-rows: auto auto; 
+  grid-gap: 2rem;
+}
+
+
+@media (min-width: 992px) {
+  .home__grid {
+    grid-template-rows: auto auto; 
+    grid-template-columns: 0.7fr 1fr; 
+    grid-template-areas:
+      "vinyl about"
+      "benefits benefits"; 
+    
+  }
+}
+
+.home__vinylAnimation {
+  grid-area: vinyl; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home__aboutSection {
+  grid-area: about;
+  background-color: #f3f4e7; 
+  border: 1px solid #d1d5b8;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.home__benefitsSection {
+  grid-area: benefits;
+  background-color: #f3f4e7;
+  border: 1px solid #d1d5b8;
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.home__title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.home__text {
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Кнопки */
+.home__buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;  
+  margin-top: 1rem;
+}
+
+.homeBtn {
+  text-decoration: none;
+  background-color: #8e9e4c; 
+  color: #fff;
+  border: 1px solid #7e8e44;
+  border-radius: 4px;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.homeBtn:hover {
+  background-color: #7e8e44;
+  transform: scale(1.02);
+}
+
+.vinylDisc {
+  width: 200px;
+  height: 200px;
+  background: url('../images/image.png') no-repeat center center / cover;
+  border-radius: 50%;
+  animation: spinVinyl 3s linear infinite;
+}
+
+@keyframes spinVinyl {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+@media (max-width: 991px) {
+  .home__grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .home__vinylAnimation,
+  .home__aboutSection,
+  .home__benefitsSection {
+    margin-bottom: 2rem;
+  }
+}

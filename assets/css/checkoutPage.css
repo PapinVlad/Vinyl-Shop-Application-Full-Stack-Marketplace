@@ -1,0 +1,111 @@
+/* --- CHECKOUT PAGE --- */
+.checkout {
+    padding: 2rem 0;
+  }
+  
+  .checkout__header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .checkout__h1 {
+    font-size: 2rem;
+  }
+  
+  .checkout__album__info {
+    display: flex;
+    gap: 1rem;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto 2rem auto; 
+  }
+  
+  .checkout__album__info--image {
+    flex: 1 1 auto;
+  }
+  
+  .checkout__album__info--image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .checkout__album__info--details {
+    flex: 1 1 auto;
+    background-color: #f3f4e7; 
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .checkout__album__info--details h2,
+  .checkout__album__info--details h3,
+  .checkout__album__info--details span {
+    display: block;
+    margin-bottom: 0.5rem;
+    background-color: #fff;
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 0.4rem;
+    color: #565f45;
+  }
+  
+  .checkout__payment__form {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #f3f4e7;
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  
+  .checkout__payment__form--h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .checkout__payment__form form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .checkout__payment__form label {
+    font-weight: 500;
+  }
+  .checkout__payment__form input[type="text"] {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .checkout__payment__form--button {
+    margin-top: 1rem;
+    background-color: #8e9e4c; 
+    color: #fff;
+    border: 1px solid #7e8e44;
+    padding: 0.7rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+  }
+  
+  .checkout__payment__form--button:hover {
+    background-color: #7e8e44;
+  }
+  
+  @media (max-width: 768px) {
+    .checkout__album__info {
+      flex-direction: column;
+    }
+  }
+  

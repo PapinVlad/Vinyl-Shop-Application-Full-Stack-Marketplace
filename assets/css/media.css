@@ -1,0 +1,197 @@
+/* Min-width for Desktop (768px and above) */
+@media (min-width: 768px) {
+    .navbar {
+        padding: 0 40px;
+    }
+
+    .nav-links {
+        display: flex; /* Show the menu by default on larger screens */
+        flex-direction: row;
+        position: static;
+        width: auto;
+        background-color: transparent;
+    }
+
+    .nav-links li {
+        margin: 0 10px;
+    }
+
+    .menu-toggle {
+        display: none; /* Hide the hamburger menu on desktop */
+    }
+
+    .nav-links a {
+        padding: 14px 20px;
+        border-radius: 4px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide the menu by default on smaller screens */
+    }
+
+    .menu-toggle {
+        display: flex; /* Show the hamburger menu on smaller screens */
+    }
+
+    .menu-toggle span {
+        background: white;
+        height: 3px;
+        width: 25px;
+        margin: 3px 0;
+        border-radius: 2px;
+    }
+}
+
+/* Tablets (768px and above) */
+
+@media only screen and (max-width: 1440px) {
+    .homeButtons__vinyl, .homeButtons__login {
+        width: 275px;
+        height: 130px;
+
+        transition: all 0.3s ease;
+    }
+
+    .homeButtons__vinyl, .homeButtons__login span {
+        line-height: 130px;
+    }
+
+    .vinyl__album {
+        margin-top: 20px;
+    }
+
+    .user__vinyl__album {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .user__vinyl__album {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .nav-links {
+        width: 100%;
+    }
+
+    .nav-links li {
+        margin: 0;
+    }
+
+    .nav-links a {
+        padding: 14px;
+    }
+
+    .pending__albums {
+        flex-direction: column;
+    }
+
+    .pending__album {
+        width: 90%;
+    }
+
+    .pending__album h2, .pending__album h3, .pending__album span {
+        width: 90%;
+    }
+}
+
+/* Mobile (320px and above) */
+
+@media only screen and (max-width: 766px) {
+    .homeButtons {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .homeButtons__login {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .homeButtons__vinyl, .homeButtons__login {
+        width: 200px;
+        height: 100px;
+        align-items: center;
+
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .homeButtons__vinyl, .homeButtons__login span {
+        line-height: 100px;
+
+        align-self: center;
+    }
+
+    footer {
+        font-size: 16px;
+    }
+
+    .vinyl__header {
+        flex-direction: column;
+    }
+
+    .vinyl__albums {
+        flex-direction: column;
+        align-items: center;
+
+        width: 90%;
+    }
+
+    .user__buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        transition: all 0.3s ease;
+    }
+
+    .user__buttons a {
+        align-items: center;
+    }
+
+    .user__buttons a:nth-child(2) {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .user__vinyl__album {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .upload__form__container {
+        width: 90%;
+
+        margin: 0 auto;
+    }
+
+    .upload__form__container form {
+        width: 100%;
+    }
+
+    .upload__form__container form div {
+        flex-direction: column;
+    }
+
+    .upload__form__container form input, .upload__form__container form textarea, .upload__form__container form select {
+        margin-top: 0;
+    }
+
+    .tableEmail, .tableAccType, .tableVinyls {
+        display: none;
+    }
+
+    table, .users__table {
+        width: 90%;
+    }
+}

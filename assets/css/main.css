@@ -1,0 +1,243 @@
+/* Importing Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 100%;
+    min-height: 100%;
+}
+
+/* General Styling */
+
+html, body {
+    margin: 0; 
+    padding: 0;
+    height: 100%;
+    box-sizing: border-box;
+  }
+  
+ 
+  
+  header {
+    grid-row: 1;
+  }
+  main {
+    grid-row: 2;
+  }
+  footer {
+    grid-row: 3;
+  }
+  
+
+/* Buy vinyl */
+
+
+
+.buyVinyl {
+    padding: 2rem 0;  
+  }
+  
+  .buyVinyl__header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .buyVinyl__h1 {
+    font-size: 2rem;
+  }
+  
+  .buyVinyl__card {
+    display: flex;         
+    justify-content: center; 
+    align-items: flex-start;  
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .buyVinyl__album {
+    background-color: #f3f4e7;   
+    border: 1px solid #d1d5b8;  
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    width: 100%;
+    max-width: 600px; 
+  }
+  
+  
+  .buyVinyl__album:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  }
+  
+  
+  .buyVinyl__album img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+  }
+  
+  
+  .buyVinyl__album h2,
+  .buyVinyl__album h3,
+  .buyVinyl__album span {
+    display: block;
+    margin-bottom: 0.5rem;
+    background-color: #fff;
+    border: 1px solid #d1d5b8;
+    border-radius: 4px;
+    padding: 0.4rem;
+    color: #565f45;
+  }
+  
+  
+  .buyVinyl__album p {
+    text-align: left;
+    margin: 1rem 0;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  
+  .buyVinyl__album a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    background-color: #8e9e4c; 
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    border: 1px solid #7e8e44;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .buyVinyl__album a:hover {
+    background-color: #7e8e44;
+    transform: scale(1.02);
+  }
+  
+  @media (max-width: 768px) {
+    .buyVinyl__album {
+      max-width: 100%; 
+    }
+  }
+  
+  
+/* Login form */
+
+.login, .register {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 2rem 0;
+  }
+  
+  .login__h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .login__form {
+    width: 90%;
+    max-width: 400px;
+    background-color: #f3f4e7;  
+    border: 1px solid #d1d5b8;
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  
+  .login__form label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+    color: #565f45; 
+  }
+  .login__form--input,
+  .login__form input[type="password"],
+  .login__form input[type="email"],
+  .login__form input[type="text"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+  }
+  
+  .login__form .submit {
+    display: inline-block;
+    margin-top: 1.2rem;
+    background-color: #8e9e4c; 
+    color: #fff;
+    border: 1px solid #7e8e44;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  .login__form .submit:hover {
+    background-color: #7e8e44;
+  }
+  
+  .login__form--register {
+    margin-top: 1rem;
+    text-align: center;
+  }
+  .login__form--register a {
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .login__form--register a span {
+    text-decoration: underline;
+  }
+  
+  .status-message {
+    background-color: #ffe8e8;
+    color: #bb0000;
+    padding: 0.6rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+  
+
+
+
+/* 404 page */
+
+.errorPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 83vh;
+}
+
+.errorPage a {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 24px;
+    text-align: center;
+
+    background-color: #FF2A58;
+
+    display: inline-block;
+    width: 320px;
+    height: 30px;
+
+    padding: 10px;
+
+    border: 1px solid #FFF;
+    border-radius: 10px;
+}
+
